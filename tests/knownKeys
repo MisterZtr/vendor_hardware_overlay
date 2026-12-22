@@ -153,3 +153,7 @@ config_is_powerbutton_fps
 config_voice_capable
 config_sms_capable
 config_mobile_data_capable
+config_screen_off_udfps_default_on
+config_screen_off_udfps_enabled
+config_sfps_sensor_props
+config_udfps_sensor_props
