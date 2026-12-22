@@ -355,6 +355,9 @@ PRODUCT_PACKAGES += \
 	treble-overlay-unihertz-jelly2 \
 	treble-overlay-unihertz-luna \
 	treble-overlay-unihertz-titanpocketeea \
+	treble-overlay-vivo-v2231 \
+	treble-overlay-vivo-v2231-nfc \
+	treble-overlay-vivo-v2231-systemui \
 	treble-overlay-vivo-y20 \
 	treble-overlay-vivo-y20-systemui \
 	treble-overlay-vivo-y31 \
